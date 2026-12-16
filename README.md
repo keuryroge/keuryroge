@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:030712,45:071A33,100:123A63&text=Keury%20Roge%20da%20Silva&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Web%20Development&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Keury Roge da Silva — Information Technology Student and Web Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0F2B4C&text=Keury%20Roge%20da%20Silva&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Web%20Development&descSize=17&descAlignY=60" width="100%" alt="Keury Roge da Silva — Information Technology Student and Web Developer" />
 
 <a href="https://www.linkedin.com/in/keury-roge-97a2483b3">
   <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -125,6 +125,6 @@ I'm open to **remote internship opportunities** and collaboration on learning-fo
 
 <sub>🇧🇷 Based in Brazil · 🎓 Information Technology student at UFERSA · 🚀 Open to remote IT internships</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:123A63,55:071A33,100:030712&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0F2B4C&section=footer" width="100%" alt="" />
 
 </div>
